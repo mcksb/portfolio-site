@@ -1,4 +1,4 @@
-import { Pill } from 'app/components/common/pill';
+import { Pill } from 'app/components/common/Pill';
 
 export function Card({ title, content }) {
     return (

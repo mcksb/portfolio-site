@@ -38,6 +38,16 @@
   --color-neutral-400: #C8C8D0;
   --color-neutral-500: #EEEEF2;
 
+  /* Slates */
+  --color-slate-50:  #F4F4F2;
+  --color-slate-100: #DDDDD8;
+  --color-slate-200: #B8B8B2;
+  --color-slate-400: #888884;
+  --color-slate-600: #505050;
+  --color-slate-800: #2A2A28;
+  --color-slate-900: #1A1A18;
+  --color-slate-950: #111110;
+
   /* Typography */
   --font-family-sans: "Geist Mono", ui-monospace, monospace;
   --font-family-mono: "Geist Mono", ui-monospace, monospace;
@@ -55,11 +65,21 @@
 
   /* Custom Animations */
   --animate-blink: blink 0.9s step-end infinite;
+  --animate-slide: slide 60s linear infinite;
+  --animate-enter: enter 27s linear;
 }
 
 @keyframes blink {
     0%, 100% { opacity: 1; }
     50% { opacity: 0; }
+}
+
+@keyframes slide {
+  to { transform: translateX(-50%) }
+}
+
+@keyframes enter {
+  from { transform: translateX(100%) }
 }
 
 ::selection {

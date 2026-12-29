@@ -1,6 +1,6 @@
 import 'app/global.css';
-import { Navbar } from 'app/components/layout/header';
-import { Footer } from 'app/components/layout/footer';
+import { Navbar } from 'app/components/layout/Navbar';
+import { Footer } from 'app/components/layout/Footer';
 
 export default function RootLayout({
   children,
@@ -15,7 +15,7 @@ export default function RootLayout({
         <title>shaun.dev</title>
         <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="1ee29894-afd9-49d7-ab34-4ed968d24ff2"  type="text/javascript"></script>
       </head>
-      <body className="bg-bg-100 min-h-screen flex flex-col">
+      <body className="bg-white dark:bg-slate-950 min-h-screen flex flex-col">
         <Navbar />
         <main className="flex-1 px-6 pt-6 pb-12 max-w-[1080px] mx-auto w-full">
           {children}
